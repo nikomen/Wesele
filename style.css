@@ -373,6 +373,10 @@ h1, h2, h3 {
   display: block;
   box-shadow: var(--shadow);
 }
+.place-media img.landscape {
+  aspect-ratio: 16 / 10;
+  object-position: 30% center;
+}
 .place-kicker {
   font-family: "Fraunces", serif;
   font-style: italic;
