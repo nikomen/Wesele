@@ -6,7 +6,7 @@ const SITE_PASSWORD = "NikodemAnna2027";
 /* ====================================================================
    2) ADRES WEB APP Z GOOGLE APPS SCRIPT
    ==================================================================== */
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyDNSH7qvuEym-7TIQ1C26085i7OyRJmSMyRFLaS4kLam_xK_xDfPHoy5jTpN6NFhs/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwqdJNbjoruPBr3xdy_CZMq-t8Qhu9mWtWUu6c1cV2qqrVnCSRihL4W6Hzr_zaagWQ/exec";
 
 /* ====================================================================
    BRAMKA HASŁA — celowo na samym początku, żeby działała nawet
