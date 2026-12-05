@@ -106,7 +106,7 @@ const T = {
     guestDieta: "Dieta",
     guestNocleg: "Nocleg",
     giftsTitle: "Zamiast kwiat\u00f3w",
-    giftsText: "Wasza obecno\u015b\u0107 to dla nas najwi\u0119kszy prezent. Je\u015bli jednak chcieliby\u015bcie nas czym\u015b obdarowa\u0107, zamiast kwiat\u00f3w najbardziej ucieszy nas los na loteri\u0119 \u2014 kto wie, mo\u017ce to w\u0142a\u015bnie Wy przyniesiecie nam szcz\u0119\u015bcie na nowej drodze.",
+    giftsText: "Wasza obecno\u015b\u0107 to dla nas najwi\u0119kszy prezent. Je\u015bli jednak chcieliby\u015bcie nas czym\u015b obdarowa\u0107, zamiast kwiat\u00f3w najbardziej ucieszy nas los na loteri\u0119 \u2014 kto wie, mo\u017ce to w\u0142a\u015bnie Wy przyniesiecie nam szcz\u0119\u015bcie na nowej drodze życia.",
     labelUwagi: "Uwagi",
     labelUwagiEm: "(alergie, specjalne potrzeby — cokolwiek chcecie nam przekazać)",
     uwagiPlaceholder: "Opcjonalnie",
