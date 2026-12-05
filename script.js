@@ -6,7 +6,7 @@ const SITE_PASSWORD = "NikodemAnna2027";
 /* ====================================================================
    2) ADRES WEB APP Z GOOGLE APPS SCRIPT
    ==================================================================== */
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyDNSH7qvuEym-7TIQ1C26085i7OyRJmSMyRFLaS4kLam_xK_xDfPHoy5jTpN6NFhs/exec";
+const GOOGLE_SCRIPT_URL = "WKLEJ_TU_URL_Z_GOOGLE_APPS_SCRIPT";
 
 /* ====================================================================
    BRAMKA HASŁA — celowo na samym początku, żeby działała nawet
@@ -68,7 +68,7 @@ const T = {
     gateError: "To hasło nie pasuje — spróbujcie jeszcze raz.",
     heroEyebrow: "Zapraszamy na nasz ślub",
     heroDate: "8 maja 2027 · Chybie & Jaworze",
-    welcomeText: "Kochani, 8 maja 2027 roku powiemy sobie 'tak' i chcemy mie\u0107 Was wtedy blisko siebie. Na tej stronie znajdziecie wszystko, co potrzebne na ten dzie\u0144 \u2014 gdzie i o kt\u00f3rej si\u0119 spotykamy oraz kr\u00f3tki formularz, w kt\u00f3rym dacie nam zna\u0107, czy mo\u017cemy na Was liczy\u0107. Nie mo\u017cemy si\u0119 doczeka\u0107, \u017ceby \u015bwi\u0119towa\u0107 razem z Wami.",
+    welcomeText: "Kochani, 8 maja 2027 roku powiemy sobie \u201etak\u201d i chcemy mie\u0107 Was wtedy blisko siebie. Na tej stronie znajdziecie wszystko, co potrzebne na ten dzie\u0144 \u2014 gdzie i o kt\u00f3rej si\u0119 spotykamy oraz kr\u00f3tki formularz, w kt\u00f3rym dacie nam zna\u0107, czy mo\u017cemy na Was liczy\u0107. Nie mo\u017cemy si\u0119 doczeka\u0107, \u017ceby \u015bwi\u0119towa\u0107 razem z Wami.",
     timelineTitle: "Plan dnia",
     timelineChurch: "Ceremonia w kościele",
     timelineParty: "Przyjęcie weselne",
@@ -105,7 +105,7 @@ const T = {
     katMaluch: "Maluch (0\u20133 lata)",
     guestDieta: "Dieta",
     guestNocleg: "Nocleg",
-    giftsTitle: "Zamiast kwiat\u00f3w \ud83c\udf40",
+    giftsTitle: "Zamiast kwiat\u00f3w",
     giftsText: "Wasza obecno\u015b\u0107 to dla nas najwi\u0119kszy prezent. Je\u015bli jednak chcieliby\u015bcie nas czym\u015b obdarowa\u0107, zamiast kwiat\u00f3w najbardziej ucieszy nas los na loteri\u0119 \u2014 kto wie, mo\u017ce to w\u0142a\u015bnie Wy przyniesiecie nam szcz\u0119\u015bcie na nowej drodze.",
     labelUwagi: "Uwagi",
     labelUwagiEm: "(alergie, specjalne potrzeby — cokolwiek chcecie nam przekazać)",
@@ -166,7 +166,7 @@ const T = {
     katMaluch: "Toddler (0\u20133 yrs)",
     guestDieta: "Dietary needs",
     guestNocleg: "Accommodation",
-    giftsTitle: "Instead of flowers \ud83c\udf40",
+    giftsTitle: "Instead of flowers",
     giftsText: "Your presence is the only gift we need. If you'd still like to give us something, instead of flowers we'd love a lottery ticket \u2014 who knows, maybe you'll bring us luck on this new road.",
     labelUwagi: "Notes",
     labelUwagiEm: "(allergies, special needs — anything else we should know)",
@@ -473,3 +473,20 @@ document.getElementById("modal-close").addEventListener("click", hideConfirmModa
 confirmModal.addEventListener("click", function (e) {
   if (e.target === confirmModal) hideConfirmModal();
 });
+
+/* ================================================================
+   DELIKATNE POJAWIANIE SIĘ SEKCJI PRZY PRZEWIJANIU
+   ================================================================ */
+(function () {
+  try {
+    if (!("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var els = document.querySelectorAll(".section");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+  } catch (e) {}
+})();
